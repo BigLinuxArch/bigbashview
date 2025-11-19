@@ -1,0 +1,11 @@
+[Trigger]
+Type = Package
+Operation = Install
+Operation = Upgrade
+Target = python
+Target = bigbashview
+
+[Action]
+Description = Automatic make links to bigbashview
+When = PostTransaction
+Exec = /usr/share/libalpm/scripts/bigbashview
